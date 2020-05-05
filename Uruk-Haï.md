@@ -5,7 +5,7 @@ Unité similaire aux [Orcs Guerriers](https://github.com/indyteo/HelmDefense/wik
 
 Type d'unité | Type de dégâts | Vague d'apparition | Cible
 :---:|:---:|:---:|:---:
-Attaquant | Zone | [...] | Unité sur son chemin
+Attaquant | Mélée Zone | [...] | Unité sur son chemin
 
 # Améliorations
 ## Statistiques
