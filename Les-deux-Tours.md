@@ -6,7 +6,7 @@ Ces tours apparaissent en deux temps, la première ayant moitié moins de statis
 
 Type d'unité | Type de dégâts | Vague d'apparition | Cible
 :---:|:---:|:---:|:---:
-Boss | Aucun | [...] | Aucune
+Boss | Aucun | [...] | /
 
 # Améliorations
 ## Statistiques
