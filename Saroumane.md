@@ -4,7 +4,7 @@
 Grand mage qui est immunisé contre les effets négatifs (feu, lenteur, etc...). Il attaque à distance avec des boules de feu et inflige beaucoup de dégâts. Cependant, il n’a pas beaucoup de points de vie et ne peut pas être touché à distance. Seul les dégâts de mêlée sont effectifs contre lui.
 Type d'unité | Type de dégâts | Vague d'apparition | Cible
 :---:|:---:|:---:|:---:
-Boss | Polyvalent Zone | [...] | Unité à sa portée
+Boss | Polyvalent de zone | [...] | Unité à sa portée
 
 # Améliorations
 ## Statistiques
