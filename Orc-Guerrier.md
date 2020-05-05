@@ -1,7 +1,7 @@
 ![Image du personnage](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.fr%2Femmanuelchomat%2Forc-et-troll%2F&psig=AOvVaw16X778GjQXpHhdd0dNHi3Q&ust=1588767479374000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMiwz57anOkCFQAAAAAdAAAAABAK)
 
-# Description
-Description du perso
+# Orc Guerrier
+Unité d'attaque de vitesse moyenne à la mêlée.
 
 Type d'unité | Type de dégâts | Vague d'apparition | Cible
 :---:|:---:|:---:|:---:
@@ -28,4 +28,4 @@ Pression | 0 | 0 | 0 | réduit la vitesse d'attaque de sa cible
 ## Caractéristiques
 ID
 :---:
-Unité d'attaque de vitesse moyenne à la mêlée.
+[...]
