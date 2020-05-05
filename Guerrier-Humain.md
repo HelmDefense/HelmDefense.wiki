@@ -1,4 +1,4 @@
-![Image de guerrier](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/tour/IMAGE)
+![Image de guerrier](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/guerrier.png)
 
 # Description
 Les guerriers sont les unités de base. Ce sont des humains qui peuvent être placés uniquement sur les chemins, qui défendent encaissant les dégâts et en en infligeant aux ennemis. Ces unités peuvent donc mourir, et ainsi disparaissent.
