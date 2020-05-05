@@ -22,7 +22,7 @@ Coût | 0 | 0 | 0
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
 Bonus de Gimli | 1 | / | / | Augmente la valeur max de PV des troupes.
-« Ça ne compte quand même que pour un ! » | 1 | [...] | [...] | À chaque ennemi tué, augmente un compteur de 1. À la fin d’une durée définie, les alliés régénèrent leur PV d’un montant proportionnel à la valeur du compteur. Si un allié dépasse le maximum de ses PV, obtient un bouclier de la valeur restante.
+*Ça n'compte quand même que pour un!* | 1 | [...] | [...] | À chaque ennemi tué, augmente un compteur de 1. À la fin d’une durée définie, les alliés régénèrent leur PV d’un montant proportionnel à la valeur du compteur. Si un allié dépasse le maximum de ses PV, obtient un bouclier de la valeur restante.
 
 # Technique
 ## Caractéristiques
