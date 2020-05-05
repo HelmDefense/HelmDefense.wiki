@@ -5,7 +5,7 @@ Les guerriers sont les unités de base. Ce sont des humains qui peuvent être pl
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
-[...] | [...] | [...] | [...]
+Défenseur | Mêlée simple | [...] | /
 
 # Améliorations
 ## Statistiques
