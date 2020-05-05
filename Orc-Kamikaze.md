@@ -1,7 +1,7 @@
 ![Image du personnage](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/ennemi/IMAGE)
 
 # Orc Kamikaze
-Unité rapide qui cible la tourelle la plus proche et qui explose à son contact. Peu de vie, inflige dégât de zone et meurt dans son explosion.
+Unité rapide qui cible la tourelle la plus proche et qui explose à son contact. Peu de vie, inflige des dégâts de zone et meurt dans son explosion.
 
 Type d'unité | Type de dégâts | Vague d'apparition | Cible
 :---:|:---:|:---:|:---:
