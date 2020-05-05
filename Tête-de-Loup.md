@@ -4,7 +4,7 @@
 Ce bulldozer sur roues écrase tout sur son passage. Cependant, il doit s’arrêter pour recharger son bélier avant de frapper les ennemis et les écraser (dégâts de zone). Il a beaucoup de vie et inflige des dégâts directs (car des petits gobelins sont à bord).
 Type d'unité | Type de dégâts | Vague d'apparition | Cible
 :---:|:---:|:---:|:---:
-Boss | Mélée Zone | [...] | Unité à sa portée
+Boss | Mêlée de zone | [...] | Unité à sa portée
 
 # Améliorations
 ## Statistiques
