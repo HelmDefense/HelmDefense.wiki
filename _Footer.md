@@ -1,0 +1,2 @@
+---
+Ce Wiki correspond au **projet de S2** de [BOT Télio](https://github.com/TelioBOT), [POMMERY Jules](https://github.com/julespopo) et [SZANTO Théo](https://github.com/indyteo) sur un `Tower Defense`. *[Plus d'infos ici](https://github.com/indyteo/HelmDefense/wiki/Pr%C3%A9sentation-du-jeu)*.
