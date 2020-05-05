@@ -1,4 +1,4 @@
-![Image de Legolas](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/tour/IMAGE)
+![Image de Legolas](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/legolas.jpg)
 
 # Description
 
