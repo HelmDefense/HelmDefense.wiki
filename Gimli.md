@@ -1,4 +1,4 @@
-![Image de Gimli](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/tour/IMAGE)
+![Image de Gimli](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/gimli.png)
 
 # Description
 
