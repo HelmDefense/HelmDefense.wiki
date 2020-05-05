@@ -22,7 +22,7 @@ Récompense quand tué | 0 | 0 | 0
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Cri de Nazgul | 0 | 0 | 0 | Étourdi les unités ennemies pendant quelques secondes. Capacité rechargeable. Si le Nazgûl est en vie.
+Cri de Nazgûl | 0 | 0 | 0 | Étourdi les unités ennemies pendant quelques secondes. Capacité rechargeable. Si le Nazgûl est en vie.
 Spectre d’Angmar | 0 | 0 | 0 | Devient invisible pendant quelques secondes. Capacité rechargeable. Si le Nazgûl est mort.
 
 # Technique
