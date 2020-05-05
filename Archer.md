@@ -1,4 +1,4 @@
-![Image d'archer](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/tour/IMAGE)
+![Image d'archer](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/archer.png)
 
 # Description
 Les archers sont les tourelles de base. Ce sont des humains qui peuvent être placés uniquement au bord des chemins, qui ne peuvent pas être atteints par les ennemis classiques (excepté les Kamikazes) et qui tirent des flèches sur les ennemis, leur infligeant des dégâts.
