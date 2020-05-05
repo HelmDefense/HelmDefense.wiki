@@ -5,7 +5,7 @@ Grand monstre lent, capable d'encaisser une grande quantité de dégâts.
 
 Type d'unité | Type de dégâts | Vague d'apparition | Cible
 :---:|:---:|:---:|:---:
-Attaquant | Zone | [...] | Unités à sa portée.
+Attaquant | Mélée zone | [...] | Unités à sa portée.
 
 # Améliorations
 ## Statistiques
