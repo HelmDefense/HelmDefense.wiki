@@ -5,7 +5,7 @@ Le roi sorcier d’Angmar est immunisé contre les effets négatifs (feu, lenteu
 
 Type d'unité | Type de dégâts | Vague d'apparition | Cible
 :---:|:---:|:---:|:---:
-boss | Polyvalent Zone | [...] | Unité à sa portée
+boss | Polyvalent de zone | [...] | Unité à sa portée
 
 # Améliorations
 ## Statistiques
