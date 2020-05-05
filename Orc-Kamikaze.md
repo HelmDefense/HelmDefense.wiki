@@ -1,4 +1,4 @@
-![Image du personnage](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/ennemi/IMAGE)
+![Image de l'Orc Kamikaze](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/orc_kamikaze.png)
 
 # Orc Kamikaze
 Unité rapide qui cible la tourelle la plus proche et qui explose à son contact. Peu de vie, inflige des dégâts de zone et meurt dans son explosion.
