@@ -1,4 +1,4 @@
-![Image du personnage](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/ennemi/IMAGE)
+![Image du personnage](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/troll.jpg)
 
 # Troll
 Grand monstre lent, capable d'encaisser une grande quantité de dégâts. 
