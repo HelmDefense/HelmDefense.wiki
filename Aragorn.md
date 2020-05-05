@@ -1,4 +1,4 @@
-![Image d'Aragorn](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/tour/IMAGE)
+![Image d'Aragorn](https://github.com/indyteo/HelmDefense/tree/wiki/img/defenseur/aragorn.jpg)
 
 # Description
 
