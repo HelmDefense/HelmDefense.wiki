@@ -22,7 +22,8 @@ Coût | 0 | 0 | 0
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Nom | 0 | 0 | 0 | Description
+Tir multiple | 3 - A | / | / | Permet à l'unité de tirer 3 flèches simultanément
+Forage | 3 - B | / | / | Permet à l'unité de transpercer les unités alignés par une seule et même flèche
 
 # Technique
 ## Caractéristiques
