@@ -4,7 +4,7 @@
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
-Héros défensif | Polyvalent simple | [...] | /
+Héros | Polyvalent simple | [...] | /
 
 # Améliorations
 ## Statistiques
