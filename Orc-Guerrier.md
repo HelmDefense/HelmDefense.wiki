@@ -1,4 +1,4 @@
-![Image du personnage](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/ennemi/IMAGE)
+![Image de l'Orc Guerrier](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/orc_guerrier.jpg)
 
 # Orc Guerrier
 Unité d'attaque de vitesse moyenne à la mêlée.
