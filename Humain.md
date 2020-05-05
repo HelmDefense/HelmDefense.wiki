@@ -1,2 +1,4 @@
 # Description
-Ce type d'unité est composé [des guerriers]() et [des archers]()
+Ce type d'unité est composé [des guerriers](https://github.com/indyteo/HelmDefense/wiki/Guerrier) et [des archers](https://github.com/indyteo/HelmDefense/wiki/Archer).
+
+Ils sont défenseurs.
