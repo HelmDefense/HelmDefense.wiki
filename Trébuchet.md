@@ -1,4 +1,4 @@
-![Image du personnage](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/tour/IMAGE)
+![Image du personnage](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/trebuchet.png)
 
 # Description
 Catapulte infligeant des dégâts de zone. Cette tour se place en bordure de chemin et prend plus de place que les unités normales.
