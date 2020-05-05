@@ -22,7 +22,7 @@ Coût | 0 | 0 | 0
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
 Bonus d'Aragorn | 1 | / | / | Améliore la puissance d’attaque à la mêlée.
-Galvaniseur | 1 | [...] | [...] | Améliore la puissance d’attaque à la mêlée.
+Galvaniseur | 1 | [...] | [...] | Amélioration de la vitesse et des dégâts pour toutes les unités dans un rayon défini autour de lui pendant une durée définie.
 
 # Technique
 ## Caractéristiques
