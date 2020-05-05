@@ -5,7 +5,7 @@ Les archers sont les tourelles de base. Ce sont des humains qui peuvent être pl
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
-[...] | [...] | [...] | [...]
+Défenseur | Distance simple | [...] | /
 
 # Améliorations
 ## Statistiques
