@@ -2,8 +2,6 @@
 
 # Tête de Loup
 Ce bulldozer sur roues écrase tout sur son passage. Cependant, il doit s’arrêter pour recharger son bélier avant de frapper les ennemis et les écraser (dégâts de zone). Il a beaucoup de vie et inflige des dégâts directs (car des petits gobelins sont à bord).
-* **Gueule de feu :** Enflamme les ennemis devant lui. Capacité rechargeable.
-
 Type d'unité | Type de dégâts | Vague d'apparition | Cible
 :---:|:---:|:---:|:---:
 Boss | Zone | [...] | Unité à sa portée
@@ -23,7 +21,7 @@ Récompense quand tué | 0 | 0 | 0
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Nom | 0 | 0 | 0 | Description
+Gueule de feu | 0 | 0 | 0 | Enflamme les ennemis devant lui.
 
 # Technique
 ## Caractéristiques
