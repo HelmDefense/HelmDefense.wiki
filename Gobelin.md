@@ -1,4 +1,4 @@
-![Image du personnage](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/ennemi/IMAGE)
+![Image du Gobelin](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/gobelin.jpg)
 
 # Gobelin
 Unité très rapide avec très peu de vie qui attaque à la mêlée et à distance. Lorsqu’il tue une unité à la mêlée, il vole une certaine quantité d’argent, en fonction de la difficulté. L’argent ne pourra pas être négatif.
