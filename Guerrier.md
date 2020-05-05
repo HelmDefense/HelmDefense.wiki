@@ -22,7 +22,7 @@ Coût | 0 | 0 | 0
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Nom | 0 | 0 | 0 | Description
+Carnage | 3 - B | / | / | Permet à l'unité de faire des dégâts de zone
 
 # Technique
 ## Caractéristiques
