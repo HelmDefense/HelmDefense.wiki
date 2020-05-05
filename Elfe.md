@@ -1,4 +1,4 @@
-![Image d'elfe](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/tour/IMAGE)
+![Image d'elfe](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/elfe.jpg)
 
 # Description
 Ces unités sont polyvalentes. Elles peuvent être mises en mode « mêlée et distance » ou « distance uniquement ». Dans le premier mode, elles attaqueront à l’arc lorsqu’il n’y a pas d’ennemis à proximité, et attaqueront à l’épée lorsque les ennemis seront à portée. Elles seront alors vulnérables aux attaques des ennemis. Dans le second mode, elles auront de meilleures statistiques à l’arc et resteront en sécurité sur le bord des chemins.
