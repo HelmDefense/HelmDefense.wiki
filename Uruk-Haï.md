@@ -1,4 +1,4 @@
-![Image du personnage](https://github.com/indyteo/HelmDefense/tree/wiki/img/perso/ennemi/IMAGE)
+![Image du l'Uruk-Haï](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/uruk_hai.jpg)
 
 # Uruk-Haï
 Unité similaire aux [Orcs Guerriers](https://github.com/indyteo/HelmDefense/wiki/Orc-Guerrier) avec de meilleures statistiques et une attaque de zone.
