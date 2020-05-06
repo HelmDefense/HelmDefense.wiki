@@ -19,11 +19,6 @@ Vitesse de déplacement | 0 | 0 | 0
 Portée (mêlée) | 0 | 0 | 0
 Portée (distance) | 0 | 0 | 0
 Récompense quand tué | 0 | 0 | 0
-## Compétences
-Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
----:|:---:|:---:|:---:|:---
-Nom | 0 | 0 | 0 | Description
-
 # Technique
 ## Caractéristiques
 ID
