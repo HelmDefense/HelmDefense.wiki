@@ -10,7 +10,7 @@ Liste complète :
     * [`EntityProjectileAttackAction`](#entityprojectileattackaction) - Déclenché lorsque le projectile d'une entité touche une autre entité.
     * [`EntityProjectileFailAction`](#entityprojectilefailaction) - Déclenché lorsque le projectile d'une entité touche un obstacle (bordure de map, etc...) ou arrive en bout de portée sans rien avoir touché.
     * [`EntityKillAction`](#entitykillaction) - Déclenché lorsqu'une entité tue une autre entité.
-    * [`EntityDamageAction`](#entitydamageaction) - Déclenché lorsqu'une entité reçoit des dégâts.
+    * [`EntityDamagedAction`](#entitydamagedaction) - Déclenché lorsqu'une entité reçoit des dégâts.
     * [`EntityDeathAction`](#entitydeathaction) - Déclenché lorsqu'une entité meurt.
 
 ***
@@ -94,7 +94,7 @@ Déclenché lorsqu'une entité tue une autre entité.
 
 [Retour à la liste des actions](#les-actions-des-capacités)
 
-##### `EntityDamageAction`
+##### `EntityDamagedAction`
 Déclenché lorsqu'une entité reçoit des dégâts.
 
 **Méthodes :**
