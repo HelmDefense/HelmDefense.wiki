@@ -22,7 +22,7 @@ Récompense quand tué | 0 | 0 | 0
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Pression | 0 | 0 | 0 | Réduit la vitesse d'attaque de sa cible
+Pression | 3 | 0 | 0 | Réduit la vitesse d'attaque de sa cible
 
 # Technique
 ## Caractéristiques
