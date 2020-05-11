@@ -12,10 +12,14 @@ Liste complète :
     * [`EntityKillAction`](#entitykillaction) - Déclenché lorsqu'une entité tue une autre entité.
     * [`EntityDamagedAction`](#entitydamagedaction) - Déclenché lorsqu'une entité reçoit des dégâts.
     * [`EntityDeathAction`](#entitydeathaction) - Déclenché lorsqu'une entité meurt.
+  * [`GameAction`](#gameaction) - Super action pour les niveaux.
+    * [`GameTickAction`](#gametickaction) - Déclenché à chaque tick (dixième de seconde) du jeu.
+    * [`GameNewWaveAction`](#gamenewwaveaction) - Déclenché à chaque nouvelle vague.
 
 ***
 ## Détail des actions
 [Retour à la liste des actions](#les-actions-des-capacités)
+
 ### `Action`
 Super action générale.
 
@@ -23,6 +27,7 @@ Super action générale.
 * Aucune
 
 [Retour à la liste des actions](#les-actions-des-capacités)
+
 #### `EntityAction`
 Super action pour les entités.
 
@@ -30,6 +35,7 @@ Super action pour les entités.
 * `Entity getEntity()` - Renvoie l'entité concernée par l'action.
 
 [Retour à la liste des actions](#les-actions-des-capacités)
+
 ##### `EntitySpawnAction`
 Déclenché juste après l'apparition de l'entité.
 
@@ -109,5 +115,30 @@ Déclenché lorsqu'une entité meurt.
 
 **Méthode :**
 * `Entity getAttacker()` - Renvoie l'entité qui a tué l'entité.
+
+[Retour à la liste des actions](#les-actions-des-capacités)
+
+#### `GameAction`
+Super action pour les niveaux.
+
+**Méthode :**
+* `Level getLvl()` - Renvoie le niveau concernée par l'action.
+
+[Retour à la liste des actions](#les-actions-des-capacités)
+
+##### `GameTickAction`
+Déclenché à chaque tick (dixième de seconde) du jeu.
+
+**Méthode :**
+* `long getTicks()` - Renvoie le nombre de ticks depuis le début du niveau.
+
+[Retour à la liste des actions](#les-actions-des-capacités)
+
+##### `GameNewWaveAction`
+Déclenché à chaque nouvelle vague.
+
+**Méthodes :**
+* `Wave getOldWave()` - Renvoie la [`Wave`](Wave) qui vient de se terminer, ou `null` pour la première vague.
+* `Wave getNewWave()` - Renvoie la [`Wave`](Wave) qui commence.
 
 [Retour à la liste des actions](#les-actions-des-capacités)
