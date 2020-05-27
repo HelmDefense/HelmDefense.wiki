@@ -25,7 +25,7 @@ Nous utilisons les actions pour créer le __système de capacités__ des entité
 > *__Exemple d'utilisation :__ La capacité de gagner de l'argent en tuant des ennemis (`BountyHuntingAbility`)*
 
 ### Les actions de la `GameLoop`
-À chaque tour de la `GameLoop`, __tous les `ticks`__ *(1/10s)* de jeu, une action *([`GameTickAction`](#gametickaction))* est déclenchée. Certains éléments comme les __niveaux__ ou les __vagues__ ont besoin d'effectuer des actions en permanence *(faire apparaître la vague suivante dans le niveau, faire apparaître l'entité suivante dans la vague, etc...)* et implémentent donc `ActionListener` pour s'enregistrer comme écouteurs d'action. Cependant, ces cas d'utilisation sont __minoritaires__ par rapport aux capacités des entités.
+À chaque tour de la `GameLoop`, soit __tous les `ticks`__ *(1/10s)* de jeu, une action *([`GameTickAction`](#gametickaction))* est déclenchée. Certains éléments comme les __niveaux__ ou les __vagues__ ont besoin d'effectuer des actions en permanence *(faire apparaître la vague suivante dans le niveau, faire apparaître l'entité suivante dans la vague, etc...)* et implémentent donc `ActionListener` pour s'enregistrer comme écouteurs d'action. Cependant, ces cas d'utilisation sont __minoritaires__ par rapport aux capacités des entités.
 
 ## Liste des actions
 Liste complète :
@@ -46,7 +46,7 @@ Liste complète :
     * [`GameTickAction`](#gametickaction) - Déclenché à chaque tick (dixième de seconde) du jeu.
     * [`GameNewWaveAction`](#gamenewwaveaction) - Déclenché à chaque nouvelle vague.
 
-***
+—--
 ## Détail des actions
 [Retour à la liste des actions](#liste-des-actions)
 
@@ -104,7 +104,7 @@ Super action pour les projectiles.
 Déclenché lorsqu'une entité tire le projectile.
 
 **Méthode :**
-* `Projectile getProj()` - Renvoie le projectile tiré.
+* Aucune
 
 [Retour à la liste des actions](#liste-des-actions)
 
