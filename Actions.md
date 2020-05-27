@@ -46,7 +46,7 @@ Liste complète :
     * [`GameTickAction`](#gametickaction) - Déclenché à chaque tick (dixième de seconde) du jeu.
     * [`GameNewWaveAction`](#gamenewwaveaction) - Déclenché à chaque nouvelle vague.
 
-—--
+___
 ## Détail des actions
 [Retour à la liste des actions](#liste-des-actions)
 
