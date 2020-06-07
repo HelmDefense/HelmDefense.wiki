@@ -10,18 +10,18 @@ Boss | Polyvalent de zone | [...] | Unité à sa portée
 ## Statistiques
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
-PV | 0 | 0 | 0
-Dégâts | 0 | 0 | 0
-Vitesse d'attaque | 0 | 0 | 0
-Dégâts par seconde | 0 | 0 | 0
-Vitesse de déplacement | 0 | 0 | 0
-Portée (mêlée) | 0 | 0 | 0
-Portée (distance) | 0 | 0 | 0
-Récompense quand tué | 0 | 0 | 0
+PV | 8000 | 11000 | 14000
+Dégâts | 800 | 1000 | 1200
+Vitesse d'attaque | 0.8 | 0.9 | 1
+Dégâts par seconde | 640 | 900 | 1200
+Vitesse de déplacement | 0.6 | 0.7 | 0.8
+Portée (distance) | 6 | 6 | 7
+Récompense quand tué | 3000 | 3500 | 4000
+
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Main Blanche de Saroumane | 0 | 0 | 0 | Converti une unité ennemie en allié pendant un certain temps. Capacité rechargeable.
+Main Blanche de Saroumane | 1 | Permanent | 6 | Converti une unité ennemie en allié pendant un certain temps.
 
 # Technique
 ## Caractéristiques
