@@ -16,6 +16,7 @@ PV | 20000 | 25000 | 32500
 Vitesse d'attaque | 0.5 | 0.75 | 1
 Portée du soin | 3 | 3.5 | 4
 Portée d’attaque | 3 | 3.5 | 4
+Nombre d'unités libérées | 5 | 7 | 10
 Récompense quand tué | 3000 | 3500 | 4000
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
