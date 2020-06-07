@@ -1,7 +1,7 @@
 ![Image de Saroumane](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/saroumane.jpg)
 
 # Saroumane
-Grand mage qui est immunisé contre les effets négatifs (feu, lenteur, etc...). Il attaque à distance avec des boules de feu et inflige beaucoup de dégâts. Cependant, il n’a pas beaucoup de points de vie et ne peut pas être touché à distance. Seul les dégâts de mêlée sont effectifs contre lui.
+Grand mage qui attaque à distance avec des boules de feu et inflige beaucoup de dégâts. Cependant, il n’a pas beaucoup de points de vie et ne peut pas être touché à distance. Seul les dégâts de mêlée sont effectifs contre lui.
 Type d'unité | Type de dégâts | Vague d'apparition | Cible
 :---:|:---:|:---:|:---:
 Boss | Polyvalent de zone | [...] | Unité à sa portée
