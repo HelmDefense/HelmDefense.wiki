@@ -28,7 +28,7 @@ Forêt d'Isengard | 1 | ∞ | permanent |Soigne les unités alliés à proximit�
 Compétence | Tier de déverrouillage | Durée de l'effet (sec) | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
 Œil de Sauron | 1 | ∞ | permanent | Ralenti les unités ennemis à proximité.
-Laser de feu | 3 | 1 | 10 | Laser qui cible une unité et inflige des dégâts à toutes les unités sur son chemin.
+Laser de feu | 3 | 1 | 5 | Laser qui cible une unité et enflamme toutes les unités ennemies sur son passage.
 
 # Technique
 ## Caractéristiques
