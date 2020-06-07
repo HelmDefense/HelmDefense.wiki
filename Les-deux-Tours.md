@@ -14,7 +14,7 @@ Boss | Aucun | [...] | /
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
 PV | 10000 | 12500 | 16250
-Vitesse d'attaque | 0.5 | 0.75 | 1
+Vitesse d'attaque | 0.5 | 0.6 | 0.7
 Portée du soin | 3 | 3.5 | 4
 Portée d’attaque | 3 | 3.5 | 4
 Nombre d'unités libérées à la mort | 5 | 7 | 10
@@ -30,7 +30,7 @@ Forêt d'Isengard | 1 | ∞ | permanent |Soigne les unités alliés à proximit�
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
 PV | 20000 | 25000 | 32500
-Vitesse d'attaque | 0.5 | 0.75 | 1
+Vitesse d'attaque | 0.5 | 0.6 | 0.7
 Portée du soin | 3 | 3.5 | 4
 Portée d’attaque | 3 | 3.5 | 4
 Nombre d'unités libérées à la mort | 5 | 7 | 10
