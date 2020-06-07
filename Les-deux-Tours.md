@@ -20,8 +20,7 @@ Récompense quand tué | 3000 | 3500 | 4000
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Forêt d'Isengard | 1 | ∞ | permanent |Soigne les unités alliés à proximité.
-Pour la tour d'Isengard.
+Forêt d'Isengard | 1 | ∞ | permanent |Soigne les unités alliés à proximité. Pour la tour d'Isengard.
 Œil de Sauron | 1 | ∞ | permanent | Ralenti les unités ennemis à proximité. Pour la tour du Mordor.
 
 # Technique
