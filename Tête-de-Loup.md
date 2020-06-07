@@ -14,7 +14,7 @@ PV | 25000 | 30000 | 37500
 Dégâts | 2000 | 2750 | 3500
 Vitesse d'attaque | 0.4 | 0.6 | 0.6
 Dégâts par seconde | 1100 | 1500 | 2100
-Vitesse de déplacement | 0.5 | 0.7 | 0.8
+Vitesse de déplacement | 0.3 | 0.4 | 0.5
 Portée (mêlée) | 2 | 2 | 2.5
 Récompense quand tué | 3000 | 3500 | 4000
 
