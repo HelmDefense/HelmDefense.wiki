@@ -10,18 +10,18 @@ Boss | Mêlée de zone | [...] | Unité à sa portée
 ## Statistiques
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
-PV | 0 | 0 | 0
-Dégâts | 0 | 0 | 0
-Vitesse d'attaque | 0 | 0 | 0
-Dégâts par seconde | 0 | 0 | 0
-Vitesse de déplacement | 0 | 0 | 0
-Portée (mêlée) | 0 | 0 | 0
-Portée (distance) | 0 | 0 | 0
-Récompense quand tué | 0 | 0 | 0
+PV | 35000 | 42500 | 50000
+Dégâts | 2000 | 2750 | 3500
+Vitesse d'attaque | 0.4 | 0.6 | 0.6
+Dégâts par seconde | 1100 | 1500 | 2100
+Vitesse de déplacement | 0.5 | 0.7 | 0.8
+Portée (mêlée) | 2 | 2 | 2.5
+Récompense quand tué | 3000 | 3500 | 4000
+
 ## Compétences
-Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
+Compétence | Tier de déverrouillage | Durée de l'effet (sec) | Temps de rechargement (sec)| Description
 ---:|:---:|:---:|:---:|:---
-Gueule de feu | 0 | 0 | 0 | Enflamme les ennemis devant lui.
+Gueule de feu | 1 | 1 | 10 | Enflamme les ennemis devant lui.
 
 # Technique
 ## Caractéristiques
