@@ -9,22 +9,34 @@ Type d'unité | Type de dégâts | Vague d'apparition | Cible
 Boss | Aucun | [...] | /
 
 # Améliorations
-## Statistiques
+## Tour d'Isengard
+### Statistiques
+Statistique | Tier 1 | Tier 2 | Tier 3
+---:|:---:|:---:|:---:
+PV | 10000 | 12500 | 16250
+Vitesse d'attaque | 0.5 | 0.75 | 1
+Portée du soin | 3 | 3.5 | 4
+Portée d’attaque | 3 | 3.5 | 4
+Nombre d'unités libérées à la mort | 5 | 7 | 10
+Récompense quand tué | 1500 | 1750 | 2000
+### Compétences
+Compétence | Tier de déverrouillage | Durée de l'effet (sec) | Temps de rechargement | Description
+---:|:---:|:---:|:---:|:---
+Forêt d'Isengard | 1 | ∞ | permanent |Soigne les unités alliés à proximité.
+
+
+## Tour du Mordor
+### Statistiques
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
 PV | 20000 | 25000 | 32500
 Vitesse d'attaque | 0.5 | 0.75 | 1
 Portée du soin | 3 | 3.5 | 4
 Portée d’attaque | 3 | 3.5 | 4
-Nombre d'unités libérées | 5 | 7 | 10
+Nombre d'unités libérées à la mort | 5 | 7 | 10
 Récompense quand tué | 3000 | 3500 | 4000
-## Compétences
-### Tour d'Isengard
-Compétence | Tier de déverrouillage | Durée de l'effet (sec) | Temps de rechargement | Description
----:|:---:|:---:|:---:|:---
-Forêt d'Isengard | 1 | ∞ | permanent |Soigne les unités alliés à proximité.
 
-### Tour du Mordor
+### Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet (sec) | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
 Œil de Sauron | 1 | ∞ | permanent | Ralenti les unités ennemis à proximité.
