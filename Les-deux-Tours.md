@@ -1,4 +1,4 @@
-![Image de la Tour d'Isengard](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/tour_isengard.jpg)
+![Image de la Tour de l'Isengard](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/tour_isengard.jpg)
 ![Image de la Tour du Mordor](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/tour_mordor.jpg)
 
 # Les deux Tours
@@ -9,7 +9,7 @@ Type d'unité | Type de dégâts | Vague d'apparition | Cible
 Boss | Aucun | [...] | /
 
 # Améliorations
-## Tour d'Isengard
+## Tour de l'Isengard
 ### Statistiques
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
