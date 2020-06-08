@@ -16,7 +16,7 @@ Vitesse d'attaque | 0.3 | 0.3 | 0.4
 Dégâts par seconde | 1100 | 1500 | 2100
 Vitesse de déplacement | 0.2 | 0.3 | 0.35
 Portée (mêlée) | 2 | 2 | 2.5
-Nombre de gobelins à son bord | 5 | 7 | 10
+Nombre de gobelins à son bord | 2 | 3 | 4
 Récompense quand tué | 3000 | 3500 | 4000
 
 ## Compétences
