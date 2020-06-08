@@ -12,7 +12,7 @@ Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
 PV | 25000 | 30000 | 37500
 Dégâts | 2000 | 2750 | 3500
-Vitesse d'attaque | 0.4 | 0.6 | 0.6
+Vitesse d'attaque | 0.3 | 0.3 | 0.4
 Dégâts par seconde | 1100 | 1500 | 2100
 Vitesse de déplacement | 0.2 | 0.3 | 0.35
 Portée (mêlée) | 2 | 2 | 2.5
