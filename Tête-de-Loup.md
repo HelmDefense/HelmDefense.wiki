@@ -21,7 +21,7 @@ Récompense quand tué | 3000 | 3500 | 4000
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet (sec) | Temps de rechargement (sec)| Description
 ---:|:---:|:---:|:---:|:---
-Gueule de feu | 1 | 1 | 10 | Enflamme les ennemis devant lui.
+Gueule de feu | 1 | 3 | 10 | Enflamme les ennemis devant lui.
 
 # Technique
 ## Caractéristiques
