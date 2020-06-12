@@ -11,14 +11,15 @@ Défenseur | Distance zone | [...] | /
 ## Statistiques
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
-PV | 0 | 0 | 0
-Dégâts | 0 | 0 | 0
-Vitesse d'attaque | 0 | 0 | 0
-Dégâts par seconde | 0 | 0 | 0
+PV | 5000 | 7500 | 10000
+Dégâts | 2000 | 3000 | 4500
+Vitesse d'attaque | 0.25 | 0.25 | 0.25
+Dégâts par seconde | 500 | 750 | 1125
 Vitesse de déplacement | 0 | 0 | 0
 Portée (mêlée) | 0 | 0 | 0
-Portée (distance) | 0 | 0 | 0
-Coût | 0 | 0 | 0
+Portée (distance) | 12 | 12 | 12
+Coût de l'unité | 1500 | 2500 | 4000
+Coût d'amélioration | 0 | 3000 | 5000
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
@@ -28,6 +29,6 @@ Calcination | 3 - B | / | / | Permet à l'unité une augmentation conséquente d
 
 # Technique
 ## Caractéristiques
-ID
-:---:
-[...]
+Nom | Sous-type d'unité
+:---:|:---:
+CATAPULT | CLASSIC
