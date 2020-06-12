@@ -1,6 +1,7 @@
 ![Image de Legolas](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/legolas.jpg)
 
 # Description
+Héros maître de l'arc, il tire ses flèches pour défaire les menaces ennemies grâce à sa vue et ses talents qui permettent de motiver les troupes archers alliés.
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
@@ -8,16 +9,16 @@ Héros | Polyvalent simple | [...] | /
 
 # Améliorations
 ## Statistiques
-Statistique | Tier 1 | Tier 2 | Tier 3
----:|:---:|:---:|:---:
-PV | 0 | 0 | 0
-Dégâts | 0 | 0 | 0
-Vitesse d'attaque | 0 | 0 | 0
-Dégâts par seconde | 0 | 0 | 0
-Vitesse de déplacement | 0 | 0 | 0
-Portée (mêlée) | 0 | 0 | 0
-Portée (distance) | 0 | 0 | 0
-Coût | 0 | 0 | 0
+Statistique | Par défaut
+---:|:---:
+PV | 4500
+Dégâts | 1100
+Vitesse d'attaque | 1.1
+Dégâts par seconde | 1210
+Vitesse de déplacement | 1.3
+Portée (mêlée) | 2
+Portée (distance) | 10
+Coût | /
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
@@ -26,6 +27,6 @@ Yeux d'Elfe | 1 | [...] | [...] | Augmentation de la portée des attaques à dis
 
 # Technique
 ## Caractéristiques
-ID
-:---:
-[...]
+Nom | Sous-type d'unité
+:---:|:---:
+LEGOLAS | HERO
