@@ -22,7 +22,7 @@ Récompense quand tué | 3000 | 3500 | 4000
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Description
 ---:|:---:|:---:|:---
-Immunité a distance | 1 | permanent | Sarumane ne peut pas être touché à distance
+Immunité a distance | 1 | permanent | Saroumane ne peut pas être touché à distance
 Immunité aux effets négatifs | 1 | permanent | Saroumane ne peut pas être soumis à des effets négatifs ( ralentissement, affaiblissement..)
 # Technique
 ## Caractéristiques
