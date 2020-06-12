@@ -5,7 +5,7 @@ Héros maître de l'attaque, il saura motiver les troupes et combattre pour gard
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
-Héros | Polyvalent simple | [...] | /
+[[Héros]] | Polyvalent simple | 1 case | [[Attaquant]]
 
 # Améliorations
 ## Statistiques
@@ -18,12 +18,11 @@ Dégâts par seconde | 560
 Vitesse de déplacement | 1.1
 Portée (mêlée) | 3
 Portée (distance) | 8
-Coût | /
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Bonus d'Aragorn | 1 | / | / | Améliore la puissance d’attaque à la mêlée.
-Galvaniseur | 1 | [...] | [...] | Amélioration de la vitesse et des dégâts pour toutes les unités dans un rayon défini autour de lui pendant une durée définie.
+Bonus d'Aragorn | Natif | Permanent | / | Améliore la puissance d’attaque à la mêlée de tous les défenseurs de +15%.
+Galvaniseur | Natif | 15s | 30s | Amélioration de la vitesse et des dégâts de +100% pour toutes les unités dans un rayon de 5 cases autour de lui pendant 15 secondes.
 
 # Technique
 ## Caractéristiques
