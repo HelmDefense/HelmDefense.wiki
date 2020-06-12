@@ -3,29 +3,28 @@
 # Orc Guerrier
 Unité d'attaque de vitesse moyenne à la mêlée.
 
-Type d'unité | Type de dégâts | Vague d'apparition | Cible
-:---:|:---:|:---:|:---:
-Attaquant | Simple | [...] | Unités sur son chemin
+Type d'unité | Type de dégâts | Cible
+:---:|:---:|:---:
+Attaquant | Simple | Unités sur son chemin
 
 # Améliorations
 ## Statistiques
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
-PV | 0 | 0 | 0
-Dégâts | 0 | 0 | 0
-Vitesse d'attaque | 0 | 0 | 0
-Dégâts par seconde | 0 | 0 | 0
-Vitesse de déplacement | 0 | 0 | 0
-Portée (mêlée) | 0 | 0 | 0
-Portée (distance) | 0 | 0 | 0
-Récompense quand tué | 0 | 0 | 0
+PV | 1000 | 1250 | 1500
+Dégâts | 150 | 250 | 350
+Vitesse d'attaque | 0.75 | 1 | 1
+Dégâts par seconde | 112.5 | 250 | 350
+Vitesse de déplacement | 1 | 1 | 1
+Portée (mêlée) | 1 | 1 | 1
+Récompense quand tué | 25 | 40 | 60
 ## Compétences
-Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
+Compétence | Tier de déverrouillage | Durée de l'effet | Force de l’effet | Description
 ---:|:---:|:---:|:---:|:---
-Oppression | 3 | 0 | 0 | Réduit la vitesse d'attaque de sa cible
+Oppression | 3 | 1s | 35% | Réduit la vitesse d'attaque de sa cible
 
 # Technique
 ## Caractéristiques
-ID
-:---:
-[...]
+Nom | Sous-type
+---:|: ---:
+ORC_WARRIOR | CLASSIC
