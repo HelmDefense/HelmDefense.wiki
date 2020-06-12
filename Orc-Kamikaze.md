@@ -19,6 +19,10 @@ Vitesse de déplacement | 1.5 | 1.5 | 1.5
 Portée (mêlée) | 0.75 | 0.75 | 0.75
 Récompense quand tué | 30 | 45 | 70
 
+## Compétences
+Compétence | Tier de déverrouillage | Description
+---:|:---:|:---
+Suicide explosif | 3 | Lors de sa mort, la bombe qu’il portait explose
 
 # Technique
 ## Caractéristiques
