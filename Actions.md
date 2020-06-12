@@ -45,6 +45,9 @@ Liste complète :
   * [`GameAction`](#gameaction) - Super action pour les niveaux.
     * [`GameTickAction`](#gametickaction) - Déclenché à chaque tick (dixième de seconde) du jeu.
     * [`GameNewWaveAction`](#gamenewwaveaction) - Déclenché à chaque nouvelle vague.
+    * [`GameWinAction`](#gamewinaction) - Déclenché à la victoire.
+    * [`GameLooseAction`](#gamelooseaction) - Déclenché à la défaite.
+    * [`GameAttackerPassedAction`](#gameattackerpassedaction) - Déclenché lorsqu'un attaquant arrive à la fin du niveau.
 
 ___
 ## Détail des actions
@@ -185,5 +188,29 @@ Déclenché à chaque nouvelle vague.
 **Méthodes :**
 * `Wave getOldWave()` - Renvoie la [`Wave`](Wave) qui vient de se terminer, ou `null` pour la première vague.
 * `Wave getNewWave()` - Renvoie la [`Wave`](Wave) qui commence, ou `null` si celle qui vient de se terminer était la dernière vague.
+
+[Retour à la liste des actions](#liste-des-actions)
+
+##### `GameWinAction`
+Déclenché à la victoire.
+
+**Méthode :**
+* Aucune
+
+[Retour à la liste des actions](#liste-des-actions)
+
+##### `GameLooseAction`
+Déclenché à la défaite.
+
+**Méthode :**
+* Aucune
+
+[Retour à la liste des actions](#liste-des-actions)
+
+##### `GameAttackerPassedAction`
+Déclenché lorsqu'un attaquant arrive à la fin du niveau.
+
+**Méthode :**
+* `LivingEntity getAttacker()` - Renvoie l'attaquant qui est passé.
 
 [Retour à la liste des actions](#liste-des-actions)
