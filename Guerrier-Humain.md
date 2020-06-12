@@ -18,7 +18,8 @@ Dégâts par seconde | 187.5 | 425 | 552.5
 Vitesse de déplacement | 0 | 0 | 0
 Portée (mêlée) | 1 | 1 | 1
 Portée (distance) | 0 | 0 | 0
-Coût | 50 | 200 | 500
+Coût de l'unité | 50 | 200 | 500
+Coût d'amélioration | 0 | 500 | 1000
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
