@@ -11,14 +11,14 @@ Défenseur | Polyvalent simple | [...] | /
 ## Statistiques
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
-PV | 0 | 0 | 0
-Dégâts | 0 | 0 | 0
-Vitesse d'attaque | 0 | 0 | 0
-Dégâts par seconde | 0 | 0 | 0
+PV | 2500 | 3000 | 3750
+Dégâts | 450 | 650 | 1050
+Vitesse d'attaque | 1.2 | 1.35 | 1.35
+Dégâts par seconde | 540 | 877.5 | 1417.5
 Vitesse de déplacement | 0 | 0 | 0
-Portée (mêlée) | 0 | 0 | 0
-Portée (distance) | 0 | 0 | 0
-Coût | 0 | 0 | 0
+Portée (mêlée) | 1 | 1 | 1
+Portée (distance) | 8 | 8 | 8
+Coût de l'unité | 700 | 1500 | 3000
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
@@ -27,6 +27,6 @@ Flèche lenteur | 3 - B | / | / | Permet à l'unité de tirer des flèches qui r
 
 # Technique
 ## Caractéristiques
-ID
-:---:
-[...]
+Nom | Sous-type d'unité
+:---:|:---:
+ELVEN | CLASSIC
