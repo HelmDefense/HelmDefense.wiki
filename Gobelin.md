@@ -21,6 +21,6 @@ Portée (distance) | 5 | 6 | 6
 Récompense quand tué | 20 | 30 | 50
 # Technique
 ## Caractéristiques
----:|:---:
-Nom | HUMAN_WARRIOR
-Sous-type | CLASSIC
+Nom | Sous-type
+---: | :---
+HUMAN_WARRIOR | CLASIC
