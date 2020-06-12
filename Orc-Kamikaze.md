@@ -22,7 +22,7 @@ Récompense quand tué | 30 | 45 | 70
 ## Compétences
 Compétence | Tier de déverrouillage | Description
 ---:|:---:|:---
-Suicide explosif | 3 | Lors de sa mort, la bombe qu’il portait explose
+Bombe à retardement | 3 | Lors de sa mort, la bombe qu’il portait explose
 
 # Technique
 ## Caractéristiques
