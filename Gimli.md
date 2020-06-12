@@ -1,6 +1,7 @@
 ![Image de Gimli](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/gimli.png)
 
 # Description
+Fier nain de la bataille accompagné de sa hache, il saura encaissé les coups et redonner forces et motivations aux soldats autour de lui.
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
@@ -8,16 +9,16 @@ Héros | Polyvalent simple | [...] | /
 
 # Améliorations
 ## Statistiques
-Statistique | Tier 1 | Tier 2 | Tier 3
----:|:---:|:---:|:---:
-PV | 0 | 0 | 0
-Dégâts | 0 | 0 | 0
-Vitesse d'attaque | 0 | 0 | 0
-Dégâts par seconde | 0 | 0 | 0
-Vitesse de déplacement | 0 | 0 | 0
-Portée (mêlée) | 0 | 0 | 0
-Portée (distance) | 0 | 0 | 0
-Coût | 0 | 0 | 0
+Statistique | Par défaut
+---:|:---:
+PV | 12500
+Dégâts | 850
+Vitesse d'attaque | 0.6
+Dégâts par seconde | 510
+Vitesse de déplacement | 0.75
+Portée (mêlée) | 3
+Portée (distance) | 6
+Coût | /
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
@@ -26,6 +27,6 @@ Bonus de Gimli | 1 | / | / | Augmente la valeur max de PV des troupes.
 
 # Technique
 ## Caractéristiques
-ID
-:---:
-[...]
+Nom | Sous-type d'unité
+:---:|:---:
+GIMLI | HERO
