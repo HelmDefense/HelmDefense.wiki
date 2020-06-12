@@ -11,14 +11,15 @@ Défenseur | Distance simple | [...] | /
 ## Statistiques
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
-PV | 0 | 0 | 0
-Dégâts | 0 | 0 | 0
-Vitesse d'attaque | 0 | 0 | 0
-Dégâts par seconde | 0 | 0 | 0
+PV | 1500 | 2000 | 3000
+Dégâts | 350 | 600 | 950
+Vitesse d'attaque | 0.9 | 0.9 | 0.9
+Dégâts par seconde | 315 | 540 | 855
 Vitesse de déplacement | 0 | 0 | 0
 Portée (mêlée) | 0 | 0 | 0
-Portée (distance) | 0 | 0 | 0
-Coût | 0 | 0 | 0
+Portée (distance) | 6 | 7 | 7
+Coût de l'unité | 0 | 0 | 0
+Coût d'amélioration | 0 | 700 | 1200
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
@@ -27,6 +28,6 @@ Forage | 3 - B | / | / | Permet à l'unité de transpercer les unités alignés 
 
 # Technique
 ## Caractéristiques
-ID
-:---:
-[...]
+Nom | Sous-type d'unité
+:---:|:---:
+ARCHER | CLASSIC
