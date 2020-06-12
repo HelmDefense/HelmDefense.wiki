@@ -25,6 +25,6 @@ Armure épaisse | 3 | Jusqu'à destruction | Apparition avec un bouclier d'une v
 
 # Technique
 ## Caractéristiques
-Name | Sous-type
+Nom | Sous-type
 ---: | :---:
 URUK_HAI | CLASSIC
