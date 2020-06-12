@@ -11,16 +11,16 @@ Attaquant | Polyvalent simple | [...] | La première unité à sa portée
 ## Statistiques
 Statistique | Tier 1 | Tier 2 | Tier 3
 ---:|:---:|:---:|:---:
-PV | 0 | 0 | 0
-Dégâts | 0 | 0 | 0
-Vitesse d'attaque | 0 | 0 | 0
-Dégâts par seconde | 0 | 0 | 0
-Vitesse de déplacement | 0 | 0 | 0
-Portée (mêlée) | 0 | 0 | 0
-Portée (distance) | 0 | 0 | 0
-Récompense quand tué | 0 | 0 | 0
+PV | 700 | 900 | 1100
+Dégâts | 100 | 175 | 220
+Vitesse d'attaque | 1 | 1 | 1
+Dégâts par seconde | 100 | 175 | 220
+Vitesse de déplacement | 1.5 | 1.5 | 1.5
+Portée (mêlée) | 1 | 1 | 1
+Portée (distance) | 5 | 6 | 6
+Récompense quand tué | 20 | 30 | 50
 # Technique
 ## Caractéristiques
-ID
-:---:
-[...]
+:---:|:---:
+Nom | HUMAN_WARRIOR
+Sous-type | CLASSIC
