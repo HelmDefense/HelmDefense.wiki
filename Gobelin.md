@@ -22,5 +22,5 @@ Récompense quand tué | 20 | 30 | 50
 # Technique
 ## Caractéristiques
 Nom | Sous-type
----: | :---
-HUMAN_WARRIOR | CLASIC
+---: | :---:
+HUMAN_WARRIOR | CLASSIC
