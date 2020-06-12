@@ -45,7 +45,7 @@ Laser de feu | 3 | ∞ | aucun | Laser qui cible une unité et enflamme toutes l
 ## Caractéristiques
 Nom | Sous-type
 ---:|:---:
-ISENGARD_TOWER | SPECIAL
-MORDOR_TOWER | SPECIAL
+ISENGARD_TOWER | BOSS
+MORDOR_TOWER | BOSS
 
 
