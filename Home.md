@@ -1,6 +1,6 @@
 *Bienvenue* sur le Wiki du projet **Helm Defense** !
 # À propos du projet
-Ceci est le **projet final de S2** de [BOT Télio](https://github.com/TelioBOT), [POMMERY Jules](https://github.com/julespopo) et [SZANTO Théo](https://github.com/indyteo). Le sujet est de réaliser un jeu de **Tower Defense**. Nous avons choisi l’univers de la **Terre du Milieu** avec la *bataille du gouffre de Helm*. Retrouvez toutes les informations sur le jeu et l’univers [[ici|Présentation-du-jeu]].
+Ceci est le **projet final de S2** de [BOT Télio](/TelioBOT), [POMMERY Jules](/julespopo) et [SZANTO Théo](/indyteo). Le sujet est de réaliser un jeu de **Tower Defense**. Nous avons choisi l’univers de la **Terre du Milieu** avec la *bataille du gouffre de Helm*. Retrouvez toutes les informations sur le jeu et l’univers [[ici|Présentation-du-jeu]].
 
 # Les unités et bâtiments
 Il existe **deux types** d'*unités* et *bâtiments* : les **[[attaquants|Attaquant]]**, qui doivent *prendre d'assaut la forteresse* du gouffre de Helm et les **[[défenseurs|Défenseur]]**, qui doivent la *défendre*.
