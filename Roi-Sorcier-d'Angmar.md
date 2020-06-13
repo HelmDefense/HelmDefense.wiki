@@ -44,10 +44,10 @@ Cri de Nazgûl | [...] | [...] | [...] | Étourdi les unités ennemies pendant q
 # Technique
 ## Caractéristiques
 ### Roi sorcier d'Angmar
-Nom | Sous-type
+Nom | Sous-type d'unité
 :---:|:---:
 ANGMAR_WITCH_KING | BOSS
 ### Nazgul
-Nom | Sous-type
+Nom | Sous-type d'unité
 :---:|:---:
 NAZGUL | BOSS
