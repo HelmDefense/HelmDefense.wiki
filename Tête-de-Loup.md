@@ -1,10 +1,11 @@
 ![Image de la Tête de Loup](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/tete_de_loup.jpg)
 
 # Tête de Loup
-Ce bulldozer sur roues écrase tout sur son passage. Il a beaucoup de vie et inflige des dégâts directs (car des petits gobelins sont à bord) ainsi que des dégâts de zone ( le bélier ).
-Type d'unité | Type de dégâts | Cible
+Ce bulldozer sur roues écrase tout sur son passage. Il a beaucoup de vie et inflige des dégâts directs (car des petits gobelins sont à bord) ainsi que des dégâts de zone (le bélier).
+
+Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:
-Boss | Mêlée de zone | Unité à sa portée
+[[Boss]] | Mêlée de zone & Distance simple | 1 case | [[Défenseurs|Défenseur]]
 
 # Améliorations
 ## Statistiques
@@ -20,13 +21,13 @@ Nombre de gobelins à son bord | 4 | 6 | 8
 Récompense quand tué | 3000 | 3500 | 4000
 
 ## Compétences
-Compétence | Tier de déverrouillage | Durée de l'effet (sec) | Temps de rechargement | Description
+Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Gueule de feu | 3 | 3 | à chaque attaque | Enflamme les ennemis devant lui.
+Gueule de feu | 1 | Permanent | / | Chaque attaque enflamme ses ennemis pendant 5 secondes.
+Recharge lente | 1 | Permanent | / | Après chaque attaque, reste immobile pendant 2 secondes pour recharger son attaque.
 
 # Technique
 ## Caractéristiques
-Nom | Sous-type
+Nom | Sous-type d'unité
 ---: | :---:
 GROND | BOSS
-
