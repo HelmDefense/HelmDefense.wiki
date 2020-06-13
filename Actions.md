@@ -12,8 +12,8 @@ Nous utilisons les actions pour créer le __système de capacités__ des entité
 
 > ```java
 > public class BountyHuntingAbility extends Ability {
-> 	public BountyHuntingAbility(Tier unlock) {
-> 		super(unlock);
+> 	public BountyHuntingAbility(Tier unlock, Tier.Specification tierSpecification) {
+> 		super(unlock, tierSpecification);
 > 	}
 > 	
 > 	@ActionHandler
