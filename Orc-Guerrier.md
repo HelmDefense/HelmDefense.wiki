@@ -27,5 +27,5 @@ Oppression | 3 | Permanent | / | Réduit la vitesse d'attaque de 35% de sa cible
 # Technique
 ## Caractéristiques
 Nom | Sous-type d'unité
----: | :---:
+:---: | :---:
 ORC_WARRIOR | CLASSIC
