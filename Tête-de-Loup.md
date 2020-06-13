@@ -5,7 +5,7 @@ Ce bulldozer sur roues écrase tout sur son passage. Il a beaucoup de vie et inf
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
-[[Boss]] | Mêlée de zone & Distance simple | 1 case | [[Défenseurs|Défenseur]]
+[[Boss]] | Mêlée de zone & Distance simple | 1 case | [[Défenseurs\|Défenseur]]
 
 # Améliorations
 ## Statistiques
