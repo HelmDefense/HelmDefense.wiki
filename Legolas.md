@@ -1,11 +1,11 @@
 ![Image de Legolas](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/legolas.jpg)
 
 # Description
-Héros maître de l'arc, il tire ses flèches pour défaire les menaces ennemies grâce à sa vue et ses talents qui permettent de motiver les troupes archers alliés.
+[[Héros]] maître de la distance, il tire ses flèches pour défaire les menaces ennemies grâce à sa vue et ses talents qui permettent de motiver les troupes alliés à distance.
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
-Héros | Polyvalent simple | [...] | /
+[[Héros]] | Polyvalent simple | 1 case | [[Attaquants\|Attaquant]]
 
 # Améliorations
 ## Statistiques
@@ -18,12 +18,11 @@ Dégâts par seconde | 1210
 Vitesse de déplacement | 1.3
 Portée (mêlée) | 2
 Portée (distance) | 10
-Coût | /
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Bonus de Legolas | 1 | / | / | Accélère la vitesse de tir des archers.
-Yeux d'Elfe | 1 | [...] | [...] | Augmentation de la portée des attaques à distance dans un rayon défini autour de lui pendant une durée définie.
+Bonus de Legolas | 1 | Permanent | / | Accélère la vitesse d'attaque des [[défenseurs\|Défenseur]] de 20%.
+Yeux d'Elfe | 1 | 15s | 30s | Augmentation de la portée d'attaque à distance dans un rayon de 5 cases autour de lui pendant 15 secondes.
 
 # Technique
 ## Caractéristiques
