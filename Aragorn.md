@@ -1,11 +1,11 @@
 ![Image d'Aragorn](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/aragorn.jpg)
 
 # Description
-Héros maître de l'attaque, il saura motiver les troupes et combattre pour garder le gouffre de Helm sous le contrôle des défenseurs. 
+[[Héros]] maître des dégâts, il saura motiver les troupes et combattre pour garder le gouffre de Helm sous le contrôle des [[défenseurs|Défenseur]]. 
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
-[[Héros]] | Polyvalent simple | 1 case | [[Attaquant]]
+[[Héros]] | Polyvalent simple | 1 case | [[Attaquants\|Attaquant]]
 
 # Améliorations
 ## Statistiques
