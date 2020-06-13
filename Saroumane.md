@@ -21,7 +21,7 @@ Récompense quand tué | 3000 | 3500 | 4000
 
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
----:|:---:|:---:|:---
+---:|:---:|:---:|:---:|:---
 Immunité a distance | 1 | Permanent | / | Offre une immunité totale aux attaques à distance
 Immunité aux effets négatifs | 1 | Permanent | / | Offre une immunité totale aux effets négatifs (ralentissement, affaiblissement...)
 
