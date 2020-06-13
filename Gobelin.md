@@ -4,7 +4,7 @@
 Unité très rapide avec très peu de vie qui attaque à la mêlée et à distance. Lorsqu’il tue une unité à la mêlée, il vole une certaine quantité d’argent, en fonction de la difficulté (30 / 60 / 100). L’argent ne pourra pas être négatif.
 
 Type d'unité | Type de dégâts | Dimension | Cible
-:---:|:---:|:---:
+:---:|:---:|:---:|:---:
 [[Attaquant]] | Polyvalent simple | 0,5 case | [[Défenseurs\|Défenseur]]
 
 # Améliorations
