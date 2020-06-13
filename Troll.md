@@ -26,5 +26,5 @@ Provocation | 3 | Permanent | / | Les [[défenseurs\|Défenseur]] sont obligés 
 # Technique
 ## Caractéristiques
 Nom | Sous-type
----: | :---:
+:---: | :---:
 TROLL | CLASSIC
