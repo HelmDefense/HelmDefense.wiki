@@ -29,5 +29,5 @@ Recharge lente | 1 | Permanent | / | Après chaque attaque, reste immobile penda
 # Technique
 ## Caractéristiques
 Nom | Sous-type d'unité
----: | :---:
+:---: | :---:
 GROND | BOSS
