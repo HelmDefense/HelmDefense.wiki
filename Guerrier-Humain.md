@@ -1,11 +1,11 @@
 ![Image de guerrier](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/guerrier.png)
 
 # Description
-Les guerriers sont les unités de base. Ce sont des humains qui peuvent être placés uniquement sur les chemins, qui défendent encaissant les dégâts et en en infligeant aux ennemis. Ces unités peuvent donc mourir, et ainsi disparaissent.
+Les guerriers sont les [[défenseurs|Défenseur]] de base. Ce sont des [[humains|Humain]] qui peuvent attaquer au corps-à-corps si elles sont suffisamment proche des chemins, qui défendent encaissant les dégâts et en en infligeant aux ennemis.
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
-Défenseur | Mêlée simple | [...] | /
+[[Défenseur]] | Mêlée simple | 0,5 case | [[Attaquants\|Attaquant]]
 
 # Améliorations
 ## Statistiques
@@ -15,15 +15,14 @@ PV | 2000 | 3000 | 4500
 Dégâts | 250 | 500 | 650
 Vitesse d'attaque | 0.75 | 0.85 | 0.85
 Dégâts par seconde | 187.5 | 425 | 552.5
-Vitesse de déplacement | 0 | 0 | 0
 Portée (mêlée) | 1 | 1 | 1
-Portée (distance) | 0 | 0 | 0
 Coût de l'unité | 50 | 200 | 500
 Coût d'amélioration | 0 | 500 | 1000
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Carnage | 3 - B | / | / | Permet à l'unité de faire des dégâts de zone
+Longue épée | 3 - A | Permanent | / | Augmente sa portée d'attaque de 0,5.
+Carnage | 3 - B | Permanent | / | Permet à l'unité de faire des dégâts de zone.
 
 # Technique
 ## Caractéristiques
