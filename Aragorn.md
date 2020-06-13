@@ -21,7 +21,7 @@ Portée (distance) | 8
 ## Compétences
 Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
 ---:|:---:|:---:|:---:|:---
-Bonus d'Aragorn | Natif | Permanent | / | Améliore la puissance d’attaque à la mêlée de tous les défenseurs de +15%.
+Bonus d'Aragorn | Natif | Permanent | / | Améliore la puissance d’attaque à la mêlée de tous les [[défenseurs\|Défenseur]] de +15%.
 Galvaniseur | Natif | 15s | 30s | Amélioration de la vitesse et des dégâts de +100% pour toutes les unités dans un rayon de 5 cases autour de lui pendant 15 secondes.
 
 # Technique
