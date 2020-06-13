@@ -27,5 +27,5 @@ Armure épaisse | 3 | Permanent | / | Apparition avec un bouclier d'une valeur d
 # Technique
 ## Caractéristiques
 Nom | Sous-type d'unité
----: | :---:
+:---: | :---:
 URUK_HAI | CLASSIC
