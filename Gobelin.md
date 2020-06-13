@@ -21,6 +21,6 @@ Portée (distance) | 5 | 6 | 6
 Récompense quand tué | 20 | 30 | 50
 # Technique
 ## Caractéristiques
-Nom | Sous-type
+Nom | Sous-type d'unité
 ---: | :---:
 GOBLIN | CLASSIC
