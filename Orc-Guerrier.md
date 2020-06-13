@@ -5,7 +5,7 @@ Unité d'[[attaque|Attaquant]] de vitesse moyenne à la mêlée.
 
 Type d'unité | Type de dégâts | Dimension | Cible
 :---:|:---:|:---:|:---:
-[[Attaquant]] | Simple | 0,5 case | [[Défenseurs|Défenseur]]
+[[Attaquant]] | Simple | 0,5 case | [[Défenseurs\|Défenseur]]
 
 # Améliorations
 ## Statistiques
