@@ -27,5 +27,5 @@ Bombe à retardement | 3 | Permanent | / | Lors de sa mort, la bombe qu’il por
 # Technique
 ## Caractéristiques
 Nom | Sous-type
----: | :---:
+:---: | :---:
 ORC_BOMBER | CLASSIC
