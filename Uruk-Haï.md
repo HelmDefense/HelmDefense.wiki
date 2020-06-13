@@ -1,11 +1,11 @@
 ![Image du l'Uruk-Haï](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/uruk_hai.jpg)
 
 # Uruk-Haï
-Unité similaire aux [Orcs Guerriers](https://github.com/indyteo/HelmDefense/wiki/Orc-Guerrier) avec de meilleures statistiques et une attaque de zone.
+Unité similaire aux [[Orcs Guerriers|Orc Guerrier]] avec de meilleures statistiques et une attaque de zone.
 
-Type d'unité | Type de dégâts | Cible
-:---:|:---:|:---:
-Attaquant | Mélée Zone | Unité sur son chemin
+Type d'unité | Type de dégâts | Dimension | Cible
+:---:|:---:|:---:|:---:
+[[Attaquant]] | Mêlée zone | 0,5 case | [[Défenseurs\|Défenseur]]
 
 # Améliorations
 ## Statistiques
@@ -18,13 +18,14 @@ Dégâts par seconde | 250 | 475 | 600
 Vitesse de déplacement | 1 | 1 | 1
 Portée (mêlée) | 1 | 2 | 2
 Récompense quand tué | 75 | 100 | 150
+
 ## Compétences
-Compétence | Tier de déverrouillage | Durée | Description
----:|:---:|:---:|:---
-Armure épaisse | 3 | Jusqu'à destruction | Apparition avec un bouclier d'une valeur proportionnelle a leur PV.
+Compétence | Tier de déverrouillage | Durée | Temps de rechargement | Description
+---:|:---:|:---:|:---:|:---
+Armure épaisse | 3 | Permanent | / | Apparition avec un bouclier d'une valeur de 50% de leur PV.
 
 # Technique
 ## Caractéristiques
-Nom | Sous-type
+Nom | Sous-type d'unité
 ---: | :---:
 URUK_HAI | CLASSIC
