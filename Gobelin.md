@@ -22,5 +22,5 @@ Récompense quand tué | 20 | 30 | 50
 # Technique
 ## Caractéristiques
 Nom | Sous-type d'unité
----: | :---:
+:---: | :---:
 GOBLIN | CLASSIC
