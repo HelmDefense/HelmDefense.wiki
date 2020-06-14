@@ -140,7 +140,7 @@ Un exemple assez intéressant de l'usage des `Vector` est le __calcul de la traj
 
 ### `Hitbox`
 #### Présentation
-Cette classe représente __un rectangle__ au sens mathématique du terme. Elle est constituée de __deux attributs__ : Une `Location` *(centre)* et une `Size` *(largeur et hauteur)*. Contrairement aux autres, elle ne possède aucune méthode renvoyant l'objet lui-même. Il est possible de __"bloquer la `Location`"__ *(action irréversible)* pour faire en sorte que l'accesseur renvoie __une copie__ de la `Location` à la place de l'originale, afin de pouvoir __partager__ la `Hitbox` liée à la `Location` d'un entité en gardant la `Location` __protégée__.
+Cette classe représente __un rectangle__ au sens mathématique du terme. Elle est constituée de __deux attributs__ : Une `Location` *(centre)* et une `Size` *(largeur et hauteur)*. Contrairement aux autres, elle ne possède aucune méthode renvoyant l'objet lui-même. Il est possible de __"bloquer la `Location`"__ *(action irréversible)* pour faire en sorte que l'accesseur renvoie __une copie__ de la `Location` à la place de l'originale, afin de pouvoir __partager__ la `Hitbox` liée à la `Location` d'une entité en gardant la `Location` __protégée__.
 
 #### Les méthodes
 * Vérifier le __chevauchement__ de deux `Hitbox` :
