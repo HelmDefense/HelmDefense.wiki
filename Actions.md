@@ -133,7 +133,7 @@ Déclenché lorsque le projectile d'une entité touche un obstacle (bordure de m
 Déclenché juste après l'apparition de l'entité.
 
 **Méthode :**
-* `Location getSpawn()` - Renvoie la [`Location`](Location) d'apparition.
+* `Location getSpawn()` - Renvoie la [`Location`](Structures-de-données-des-coordonnées) d'apparition.
 
 [Retour à la liste des actions](#liste-des-actions)
 
@@ -141,8 +141,8 @@ Déclenché juste après l'apparition de l'entité.
 Déclenché au déplacement d'une entité.
 
 **Méthodes :**
-* `Location getFrom()` - Renvoie la [`Location`](Location) de départ.
-* `Location getTo()` - Renvoie la [`Location`](Location) d'arrivé.
+* `Location getFrom()` - Renvoie la [`Location`](Structures-de-données-des-coordonnées) de départ.
+* `Location getTo()` - Renvoie la [`Location`](Structures-de-données-des-coordonnées) d'arrivé.
 
 [Retour à la liste des actions](#liste-des-actions)
 
