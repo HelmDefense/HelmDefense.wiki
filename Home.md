@@ -1,3 +1,5 @@
+![Logo Helm Defense](https://github.com/indyteo/HelmDefense/blob/wiki/img/Banner%20Helm%20Defense.png)
+
 *Bienvenue* sur le Wiki du projet **Helm Defense** !
 # À propos du projet
 Ceci est le **projet final de S2** de [BOT Télio](/TelioBOT), [POMMERY Jules](/julespopo) et [SZANTO Théo](/indyteo). Le sujet est de réaliser un jeu de **Tower Defense**. Nous avons choisi l’univers de la **Terre du Milieu** avec la *bataille du gouffre de Helm*. Retrouvez toutes les informations sur le jeu et l’univers [[ici|Présentation-du-jeu]].
