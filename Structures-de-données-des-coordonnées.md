@@ -170,7 +170,7 @@ Ces différentes structures relatives aux coordonnées sont conçues pour pouvoi
 
 Nous appelons `loc` la __`Location` actuelle de l'entité__ et `l` son __objectif__. La première étape est de __calculer le `Vector` `v` entre ces deux positions__, ainsi que la __distance `d` à parcourir__. Pour calculer un __vecteur unitaire__ ayant la même direction, il faudrait diviser ce vecteur par `d`, puis mettre à l'échelle ce vecteur unitaire en le multipliant par la __vitesse en case par tick__ pour obtenir le __vecteur de translation de notre déplacement__.
 
-Cependant, effectuer une division puis une multiplication ne serait __pas optimisé__, en effet il vaut mieux d'abord __calculer notre facteur__ de mise à l'échelle en case par tick, le __diviser par `d`__ et enfin __multiplier notre vecteur__ par le résultat. Ainsi, pour obtenir ce facteur, nous avons la __vitesse de déplacement__ de l'unité *(en case par seconde)*, qu'il nous suffit de __diviser par les TPS__ *(en tick par seconde)* pour avoir des __case par seconde__.
+Cependant, effectuer une division puis une multiplication ne serait __pas optimisé__, en effet il vaut mieux d'abord __calculer notre facteur__ de mise à l'échelle en case par tick, le __diviser par `d`__ et enfin __multiplier notre vecteur__ par le résultat. Ainsi, pour obtenir ce facteur, nous avons la __vitesse de déplacement__ de l'unité *(en case par seconde)*, qu'il nous suffit de __diviser par les TPS__ *(en tick par seconde)* pour avoir des __case par tick__.
 
 Enfin, la dernière étape dans l'exemple consiste à __vérifier__ que notre déplacement ne nous a pas fait __dépasser notre objectif__, de ce revient à rechercher si la __norme de notre vecteur__ final est supérieure à la __distance initiale__ à parcourir.
 
