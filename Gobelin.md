@@ -19,6 +19,12 @@ Vitesse de déplacement | 1.5 | 1.5 | 1.5
 Portée (mêlée) | 1 | 1 | 1
 Portée (distance) | 5 | 6 | 6
 Récompense quand tué | 20 | 30 | 50
+
+## Compétences
+Compétence | Tier de déverrouillage | Durée de l'effet | Temps de rechargement | Description
+---:|:---:|:---:|:---:|:---
+Flèches empoisonnées | 3 | Permanent | / | Tire des flèches empoisonnées infligeant des dégâts a intervalle régulier
+
 # Technique
 ## Caractéristiques
 Nom | Sous-type d'unité
