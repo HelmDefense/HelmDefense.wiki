@@ -1,4 +1,4 @@
-![Image de Legolas](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/legolas.jpg)
+![Image de Legolas](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/defenseur/legolas.jpg)
 
 # Description
 [[Héros]] maître de la distance, il tire ses flèches pour défaire les menaces ennemies grâce à sa vue et ses talents qui permettent de motiver les troupes alliés à distance.
