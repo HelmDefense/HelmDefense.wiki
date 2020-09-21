@@ -1,4 +1,4 @@
-![Logo Helm Defense](https://github.com/indyteo/HelmDefense/blob/wiki/img/Banner%20Helm%20Defense.png)
+![Logo Helm Defense](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/Banner%20Helm%20Defense.png)
 
 *Bienvenue* sur le Wiki du projet **Helm Defense** !
 # À propos du projet
