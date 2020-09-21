@@ -1,4 +1,4 @@
-![Image de Saroumane](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/saroumane.jpg)
+![Image de Saroumane](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/attaquant/saroumane.jpg)
 
 # Saroumane
 Grand mage qui attaque à distance avec des boules de feu qui enflamment les victimes pendant 3,5 secondes et infligent beaucoup de dégâts. Il ne peut pas être touché à distance. Cependant, il n’a pas beaucoup de points de vie.
