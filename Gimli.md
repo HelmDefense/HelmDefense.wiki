@@ -1,4 +1,4 @@
-![Image de Gimli](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/gimli.png)
+![Image de Gimli](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/defenseur/gimli.png)
 
 # Description
 Fier nain de la bataille accompagné de sa hache, il saura encaisser les coups et redonner forces et motivations aux soldats autour de lui.
