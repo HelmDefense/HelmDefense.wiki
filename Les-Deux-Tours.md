@@ -1,5 +1,5 @@
-![Image de la Tour de l'Isengard](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/tour_isengard.jpg)
-![Image de la Tour du Mordor](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/tour_mordor.jpg)
+![Image de la Tour de l'Isengard](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/attaquant/tour_isengard.jpg)
+![Image de la Tour du Mordor](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/attaquant/tour_mordor.jpg)
 
 # Les Deux Tours
 Ces tours apparaissent en deux temps, la première ayant moitié moins de statistiques classique que la deuxième. Ces tours sont lentes et ont beaucoup de points de vie, mais n'infligent aucun dégât direct. La première tour fait apparaître, toutes les 5 secondes, un [[Orc Guerrier]], tandis que pour la seconde, il s’agit d’un [[Uruk-Haï]]. Lors de leur destruction, elles font apparaître 5 unités.
