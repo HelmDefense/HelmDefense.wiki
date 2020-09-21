@@ -28,7 +28,7 @@ Nous utilisons les actions pour créer le __système de capacités__ des entité
 À chaque tour de la `GameLoop`, soit __tous les `ticks`__ *(1/10s)* de jeu, une action *([`GameTickAction`](#gametickaction))* est déclenchée. Certains éléments comme les __niveaux__ ou les __vagues__ ont besoin d'effectuer des actions en permanence *(faire apparaître la vague suivante dans le niveau, faire apparaître l'entité suivante dans la vague, etc...)* et implémentent donc `ActionListener` pour s'enregistrer comme écouteurs d'action. Cependant, ces cas d'utilisation sont __minoritaires__ par rapport aux capacités des entités.
 
 ## Liste des actions
-[![Diagramme de classe des Actions](https://github.com/indyteo/HelmDefense/blob/wiki/img/Actions.png)](https://github.com/indyteo/HelmDefense/blob/wiki/img/Actions.png "Cliquer pour voir en pleine résolution")
+[![Diagramme de classe des Actions](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/Actions.png)](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/Actions.png "Cliquer pour voir en pleine résolution")
 
 Liste complète :
 * [`Action`](#action) - Super action générale.
