@@ -1,4 +1,4 @@
-![Image d'archer](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/archer.png)
+![Image d'archer](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/defenseur/archer.png)
 
 # Description
 Les archers sont les [[défenseurs|Défenseur]] de base. Ce sont des [[humains|Humain]] qui peuvent infliger des dégâts à distance, qui peuvent ne pas être atteints au corps à corps (si on les place judicieusement) et qui tirent des flèches sur les [[attaquants|Attaquant]].
