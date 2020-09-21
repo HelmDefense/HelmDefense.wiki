@@ -1,4 +1,4 @@
-![Image de guerrier](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/guerrier.png)
+![Image de guerrier](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/defenseur/guerrier.png)
 
 # Description
 Les guerriers sont les [[défenseurs|Défenseur]] de base. Ce sont des [[humains|Humain]] qui peuvent attaquer au corps-à-corps si elles sont suffisamment proche des chemins, qui défendent encaissant les dégâts et en en infligeant aux ennemis.
