@@ -1,4 +1,4 @@
-![Image de l'Orc Kamikaze](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/orc_kamikaze.png)
+![Image de l'Orc Kamikaze](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/attaquant/orc_kamikaze.png)
 
 # Orc Kamikaze
 Unité rapide qui explose au contact du premier ennemi. Peu de vie, inflige des dégâts de zone et meurt dans son explosion.
