@@ -22,4 +22,4 @@ public void move(Dir dir) {
 ### Le diagramme de séquence
 Voici le __diagramme de séquence__ simplifié *(au niveau des appels enchaînés pour obtenir la vitesse de jeu et la taille de l'entité, et la méthode `stat(Attribute)` qui calcule les `AttributeModifier` présents sur l'entité afin de renvoyer la statistique actuelle)* :
 
-[![Diagramme de séquence du déplacement des Héros](https://github.com/indyteo/HelmDefense/blob/wiki/img/D%C3%A9placement%20des%20H%C3%A9ros.png)](https://github.com/indyteo/HelmDefense/blob/wiki/img/D%C3%A9placement%20des%20H%C3%A9ros.png "Cliquer pour voir en pleine résolution")
+[![Diagramme de séquence du déplacement des Héros](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/D%C3%A9placement%20des%20H%C3%A9ros.png)](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/D%C3%A9placement%20des%20H%C3%A9ros.png "Cliquer pour voir en pleine résolution")
