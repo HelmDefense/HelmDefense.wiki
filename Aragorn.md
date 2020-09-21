@@ -1,4 +1,4 @@
-![Image d'Aragorn](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/aragorn.jpg)
+![Image d'Aragorn](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/defenseur/aragorn.jpg)
 
 # Description
 [[Héros]] maître des dégâts, il saura motiver les troupes et combattre pour garder le gouffre de Helm sous le contrôle des [[défenseurs|Défenseur]]. 
