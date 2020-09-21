@@ -1,4 +1,4 @@
-![Image d'elfe](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/elfe.jpg)
+![Image d'elfe](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/defenseur/elfe.jpg)
 
 # Description
 Ces unités sont polyvalentes. Elles peuvent attaquer aussi bien à distance qu'au corps-à-corps. Il peut être stratégique de les placer à bonne distance étant donné leur grande portée d'attaque, mais peuvent aussi être positionnés plus proche des chemins pour profiter de leur attaque au corps-à-corps.
