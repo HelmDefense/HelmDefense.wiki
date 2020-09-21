@@ -1,4 +1,4 @@
-![Image du Roi Sorcier d'Angmar](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/roi_sorcier_angmar.jpg)
+![Image du Roi Sorcier d'Angmar](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/attaquant/roi_sorcier_angmar.jpg)
 
 # Roi Sorcier d'Angmar
 > Cette page concerne un boss qui n'est pas encore implémenté dans le jeu.
