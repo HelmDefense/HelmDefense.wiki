@@ -1,4 +1,4 @@
-![Image du personnage](https://github.com/indyteo/HelmDefense/blob/wiki/img/defenseur/trebuchet.png)
+![Image du personnage](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/defenseur/trebuchet.png)
 
 # Description
 Catapulte infligeant des dégâts de zone. Ce bâtiment prend plus de place que les unités normales, est plus lent, mais inflige de gros dégâts de zone.
