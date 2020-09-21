@@ -1,4 +1,4 @@
-![Image de la Tête de Loup](https://github.com/indyteo/HelmDefense/blob/wiki/img/attaquant/tete_de_loup.jpg)
+![Image de la Tête de Loup](https://github.com/HelmDefense/HelmDefense/blob/wiki/img/attaquant/tete_de_loup.jpg)
 
 # Tête de Loup
 Ce bulldozer sur roues écrase tout sur son passage. Il a beaucoup de vie et inflige des dégâts directs (car des petits gobelins sont à bord) ainsi que des dégâts de zone (le bélier). Lors de sa destruction, les gobelins sont relâchés, si toutefois ils sont toujours en vie (ils sont soumis aux règles standards des attaques de zone sur le bélier).
